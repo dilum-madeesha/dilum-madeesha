@@ -13,8 +13,8 @@
 - 🌱 Learning **React, Node.js, and Go**
 - 👯 Looking to collaborate on **Open Source Projects**
 - 🤝 Looking for help with **Part Time Management System**
-- 💬 Ask me about **React, JavaScript, HTML, CSS**
-- 📫 Reach me at **your-email@gmail.com**
+- 💬 Ask me about **React, JavaScript, TypeScript, HTML, CSS**
+- 📫 Reach me at **dilummadeeshaddeerainshge@gmail.com**
 - ⚡ Fun Fact: **I turn coffee ☕ into code 💻**
 
 ---
@@ -59,13 +59,7 @@
 
 ---
 
-## 🏆 GitHub Trophies
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=yourusername&theme=algolia&margin-w=15&margin-h=15" />
-</p>
-
----
 
 ## 📈 Top Languages
 
